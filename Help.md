@@ -3,4 +3,6 @@ Welcome to the Latex Project-Report-Template wiki!
 
 >THIS template is shared for the students (UG & PG) of RV College of Engineering, Bengaluru, India.
 ---
-[Compiling Abbreviations and List of symbols](https://github.com/rvce-latex/Project-Report-Template/wiki/Compiling-Abbreviations-and-List-of-symbols)
+Links:
+   - [Compiling Abbreviations and List of symbols](https://github.com/rvce-latex/Project-Report-Template/wiki/Compiling-Abbreviations-and-List-of-symbols)
+   - 
