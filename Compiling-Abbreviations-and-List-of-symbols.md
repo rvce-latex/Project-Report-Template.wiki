@@ -23,3 +23,5 @@ In this section, we look at important setting that needs to be done in *TexMaker
    ![makeglossaries](https://user-images.githubusercontent.com/85557733/174431835-a5184c81-2b17-4ae5-a0e6-72914773b054.JPG)
    
    - Re-run `pdflatex`
+
+Ref: More details on Glossary can found from [here](https://en.wikibooks.org/wiki/LaTeX/Glossary).
