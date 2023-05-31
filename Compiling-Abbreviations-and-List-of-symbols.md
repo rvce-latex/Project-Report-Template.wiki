@@ -34,4 +34,9 @@ In this section, we look at important setting that needs to be done in *TeXstudi
 
 Goto: `Tools > Commands > Makeglossaries` 
 
+- If you get an error message as shown below, then, you can download perl from [strawberryperl.com](https://strawberryperl.com/) (for windows user).
+
+![image](https://github.com/rvce-latex/Project-Report-Template/assets/85557733/5d156d55-4917-4975-bd4c-f71bd33f82f8)
+
+
 2. Next rerun PDFLatex to get all your Abbreviations back.
