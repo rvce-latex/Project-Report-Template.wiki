@@ -19,7 +19,7 @@ In this section, we look at important setting that needs to be done in *TexMaker
    - After running `pdflatex`
       - This could be done either by running Quick Build or PDFLatex
    - Now switch to `makeglossaries` and it once.
-      - If you get an error message as shown below, then, you can download perl from [strawberryperl.com](https://strawberryperl.com/) (for windows user).
+      - If you get an error message as shown below, then, you can download perl from [strawberryperl.com](https://strawberryperl.com/) (for windows user). Install it and then **reopen** your Code editor again to ensure that the installation is recoganized by the editor. **Redo Step 1**, for successfull Glossaries compilation.
 
    ![makeglossaries](https://user-images.githubusercontent.com/85557733/174431835-a5184c81-2b17-4ae5-a0e6-72914773b054.JPG)
    
@@ -34,7 +34,7 @@ In this section, we look at important setting that needs to be done in *TeXstudi
 
 Goto: `Tools > Commands > Makeglossaries` 
 
-- If you get an error message as shown below, then, you can download perl from [strawberryperl.com](https://strawberryperl.com/) (for windows user).
+- If you get an error message as shown below, then, you can download perl from [strawberryperl.com](https://strawberryperl.com/) (for windows user). Install it and then **reopen** your Code editor again to ensure that the installation is recoganized by the editor. **Redo Step 1**, for successfull Glossaries compilation.
 
 ![image](https://github.com/rvce-latex/Project-Report-Template/assets/85557733/5d156d55-4917-4975-bd4c-f71bd33f82f8)
 
