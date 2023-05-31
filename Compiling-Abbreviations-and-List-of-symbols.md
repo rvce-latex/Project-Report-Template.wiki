@@ -1,3 +1,4 @@
+# Texmaker
 In this section, we look at important setting that needs to be done in *TexMaker*, before we compile them.
 
 1. Define custom command:
@@ -25,3 +26,12 @@ In this section, we look at important setting that needs to be done in *TexMaker
    - Re-run `pdflatex`
 
 Ref: More details on Glossary can found from [here](https://en.wikibooks.org/wiki/LaTeX/Glossary).
+
+# TeXstudio
+In this section, we look at important setting that needs to be done in *TeXstudio*, before we compile them.
+
+1. After your first run of the PDFLatex, you can use the following options to run `makeglossaries`
+
+Goto: `Tools > Commands > Makeglossaries` 
+
+2. Next rerun PDFLatex to get all your Abbreviations back.
