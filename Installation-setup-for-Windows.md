@@ -8,7 +8,7 @@ Note: In Youtube videos, you might have seen using Texmaker, but I personally re
 
 Now that we have done with the basic setup to run a latex document in your system. Next we need to setup some more tools to work with Bibliography and Abbreviations (Acronyms) in your project report.
 1. JabRef - It's a free reference manager: Download it from [Here](https://www.jabref.org/download/win)
-1. Strawberry Perl - Tool needed to properly compile your Bibiliography: Download Strawberry Perl from [Here](https://strawberryperl.com/)
+1. Strawberry Perl - Tool needed to properly compile your Bibliography: Download Strawberry Perl from [Here](https://strawberryperl.com/)
 
 ## Installation
 
